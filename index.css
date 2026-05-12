@@ -1,0 +1,104 @@
+body{
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    background-color: rgba(246, 239, 242, 0.596);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* HEADER */
+
+header{
+    background-color: rgba(255, 228, 196, 0.644);
+    padding: 20px;
+}
+
+h1{
+    color: rgba(108, 8, 8, 0.678);
+    text-shadow: 2px 2px 3px gray;
+}
+
+h2{
+    color: rgb(16, 72, 193);
+    text-shadow: 1px 1px 2px gray;
+}
+
+p{
+    font-size: 16px;
+    line-height: 1.5;
+    color: rgb(6, 5, 7);
+}
+
+/* NAVIGATION */
+
+.nav-links{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+}
+
+.nav-links a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.nav-links a:hover{
+    color: rgb(230, 115, 138);
+}
+
+/* SECTION DESIGN */
+
+section{
+    width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* EDUCATION */
+
+#Education{
+    background-color:rgba(245, 149, 245, 0.7);
+}
+
+/* PROJECTS */
+
+#projects{
+    background-color: rgba(173, 216, 230, 0.7);
+}
+
+/* SKILLS */
+
+#skills{
+    background-color:khaki;
+}
+
+.skill-list{
+    list-style: none;
+    padding: 0;
+}
+
+.skill-list li{
+    padding: 8px;
+    font-weight: bold;
+}
+
+/* CONTACT */
+
+#contact{
+    background-color:  rgba(152, 121, 83, 0.644);
+}
+
+/* FOOTER */
+
+footer{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    margin-top: 20px;
+}
